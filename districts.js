@@ -776,8 +776,8 @@ const cityDistrictsMap = {
     ],
   },
   40: {
-    // Kırıkkale
-    name: "Kırıkkale",
+    // Kırşehir
+    name: "Kırşehir",
     districts: [
       { id: "1869", name: "AKÇAKENT" },
       { id: "1754", name: "AKPINAR" },
@@ -1305,8 +1305,8 @@ const cityDistrictsMap = {
     ],
   },
   69: {
-    // Ardahan
-    name: "Ardahan",
+    // Bayburt
+    name: "Bayburt",
     districts: [
       { id: "1767", name: "AYDINTEPE" },
       { id: "1788", name: "DEMİRÖZÜ" },
